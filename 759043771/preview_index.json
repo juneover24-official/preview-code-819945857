@@ -1,7 +1,7 @@
 {
   "qq_number": "819945857",
   "group_number": "759043771",
-  "updated_at": "2026-12-07T03:13:43+00:00",
+  "updated_at": "2026-12-07T03:17:25+00:00",
   "skins": [
     {
       "name": "LianYiの将杀",
@@ -259,6 +259,13 @@
       "thumb": "LianYiの魔咒-融底.bds_py_26_light_thumb.png",
       "full": "LianYiの魔咒-融底.bds_py_26_light_thumb.png",
       "file_id": "21be0de1143f96b0e4232c8eed637563"
+    },
+    {
+      "name": "LianYiの圣母怜子图",
+      "file": "LianYiの圣母怜子图.bds",
+      "thumb": "LianYiの圣母怜子图.bds_py_26_light_thumb.png",
+      "full": "LianYiの圣母怜子图.bds_py_26_light_thumb.png",
+      "file_id": "9c66b790e37d6e36d6793cebcc693f98"
     }
   ]
 }
