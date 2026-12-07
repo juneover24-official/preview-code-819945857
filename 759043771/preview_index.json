@@ -1,7 +1,7 @@
 {
   "qq_number": "819945857",
   "group_number": "759043771",
-  "updated_at": "2026-12-07T03:03:10+00:00",
+  "updated_at": "2026-12-07T03:13:43+00:00",
   "skins": [
     {
       "name": "LianYiの将杀",
@@ -252,6 +252,13 @@
       "thumb": "LianYiの肮脏的交易.bds_py_26_light_thumb.png",
       "full": "LianYiの肮脏的交易.bds_py_26_light_thumb.png",
       "file_id": "0fd233901fa2ae2b7730a763a6da51a9"
+    },
+    {
+      "name": "LianYiの魔咒-彩底",
+      "file": "LianYiの魔咒-融底.bds",
+      "thumb": "LianYiの魔咒-融底.bds_py_26_light_thumb.png",
+      "full": "LianYiの魔咒-融底.bds_py_26_light_thumb.png",
+      "file_id": "21be0de1143f96b0e4232c8eed637563"
     }
   ]
 }
