@@ -1,7 +1,7 @@
 {
   "qq_number": "819945857",
   "group_number": "759043771",
-  "updated_at": "2026-12-07T02:55:12+00:00",
+  "updated_at": "2026-12-07T02:57:45+00:00",
   "skins": [
     {
       "name": "LianYiの将杀",
@@ -238,6 +238,13 @@
       "thumb": "LianYiの骨与花瓣-融底.bds_py_26_light_thumb.png",
       "full": "LianYiの骨与花瓣-融底.bds_py_26_light_thumb.png",
       "file_id": "794263ea50e2e51defc9978ef5af04bd"
+    },
+    {
+      "name": "LianYiのunsleep",
+      "file": "LianYiのunsleep.bds",
+      "thumb": "LianYiのunsleep.bds_py_26_light_thumb.png",
+      "full": "LianYiのunsleep.bds_py_26_light_thumb.png",
+      "file_id": "2770aa3283c02a616d20eca8284348f7"
     }
   ]
 }
