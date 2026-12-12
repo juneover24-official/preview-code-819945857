@@ -1,7 +1,7 @@
 {
   "qq_number": "819945857",
   "group_number": "759043771",
-  "updated_at": "2026-12-07T03:17:43+00:00",
+  "updated_at": "2026-12-12T08:31:10+00:00",
   "skins": [
     {
       "name": "LianYiの将杀",
@@ -273,6 +273,13 @@
       "thumb": "刷卡还是现金.bds_py_26_light_thumb.png",
       "full": "刷卡还是现金.bds_py_26_light_thumb.png",
       "file_id": "2c27db55cb2bbcfab611fe7635c1c33a"
+    },
+    {
+      "name": "LianYiの素描",
+      "file": "LianYiの素描.bds",
+      "thumb": "LianYiの素描.bds_py_26_light_thumb.png",
+      "full": "LianYiの素描.bds_py_26_light_thumb.png",
+      "file_id": "4420977112f9a843f920d10bb02b415e"
     }
   ]
 }
